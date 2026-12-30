@@ -1,167 +1,96 @@
-# Joshua Francis
+&#x20;\<!-- Animated banner -->
 
-### Software Developer | Cloud & DevOps Enthusiast | AI & Cybersecurity Explorer
+\<p align="center">   \<img src="./assets/Neon%20Circuitry%20in%20the%20Dark.png" width="100%" alt="Joshua Francis - Neon Circuitry"/> \</p>
 
-<div align="center">
+\<h1 align="center">Hey, I'm Joshua Francis 👋\</h1>
 
-<img src="./assets/Neon%20Circuitry%20in%20the%20Dark.png" width="100%" alt="Joshua Francis - Neon Circuitry Banner" />
+\<p align="center">   \<a href="[https://readme-typing-svg.demolab.com/](https://readme-typing-svg.demolab.com/)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Software+Developer;Cloud+%26+DevOps+Enthusiast;Python+%26+Web+Developer;AI+%26+Cybersecurity+Explorer](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&duration=3000\&pause=1000\&color=58A6FF\&center=true\&vCenter=true\&width=650\&lines=Software+Developer;Cloud+%26+DevOps+Enthusiast;Python+%26+Web+Developer;AI+%26+Cybersecurity+Explorer)" alt="Typing SVG"/>   \</a> \</p>
 
-**Building technology. Exploring possibilities. Creating solutions.**
-
-[GitHub](https://github.com/joshuafrancisjf4) · [LinkedIn](https://www.linkedin.com/in/joshuafrancisjf4/)
-
-</div>
+\<p align="center">   \<a href="[https://github.com/joshuafrancisjf4](https://github.com/joshuafrancisjf4)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/joshuafrancisjf4/](https://www.linkedin.com/in/joshuafrancisjf4/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
 
 ---
 
-## 👨‍💻 About Me
+### 👨‍💻 About Me
 
-Hello! I'm **Joshua Francis**, a student and aspiring software developer passionate about technology, problem-solving, and continuous learning.
-
-I enjoy building practical applications and exploring how software, cloud infrastructure, artificial intelligence, and cybersecurity can work together to solve real-world problems.
-
-- 💻 Interested in software engineering and application development.
-- ☁️ Exploring cloud computing and cloud infrastructure.
-- ⚙️ Learning DevOps, automation, and CI/CD practices.
-- 🤖 Exploring Agentic AI, AI agents, and LLM-powered applications.
-- 🔐 Interested in cybersecurity and threat detection.
-- ⛓️ Exploring blockchain and decentralized technologies.
-- 🌱 Continuously learning through hands-on projects.
-- 🎯 Working towards starting my professional journey in technology.
+- 🎓 I'm a student and aspiring software developer.
+- 💻 I enjoy building applications and solving real-world problems.
+- ☁️ Interested in cloud computing, infrastructure, and modern technologies.
+- 🔐 Exploring cybersecurity and secure application development.
+- 🌱 Constantly learning through hands-on projects and experimentation.
+- 🎯 Looking forward to opportunities to contribute, collaborate, and grow as a developer.
 
 ---
 
-## 🛠️ Technical Skills
+### 🛠️ Tech Stack
 
-**Programming Languages**
+**Languages**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js" alt="Python and JavaScript" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,js](https://skillicons.dev/icons?i=python,js)" />
+\</p>
 
-**Frontend Development**
+**Web Development**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,react" alt="HTML, CSS and React" />
-</p>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,react](https://skillicons.dev/icons?i=html,css,react)" />
+\</p>
 
-**Tools & Platforms**
+**Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and Visual Studio Code" />
-</p>
-
----
-
-## 🌐 Technology Interests
-
-I'm particularly interested in exploring these areas and developing practical knowledge through projects and experimentation.
-
-| Domain | Areas of Interest |
-|:--|:--|
-| ☁️ **Cloud Computing** | AWS, Cloud Infrastructure, Cloud Services |
-| ⚙️ **DevOps** | CI/CD, Automation, Deployment, Infrastructure |
-| 🤖 **Agentic AI** | AI Agents, Autonomous Workflows, Intelligent Applications |
-| 🧠 **LLMs** | Large Language Models, Prompt Engineering, RAG |
-| ⛓️ **Blockchain** | Decentralized Systems, Smart Contracts, Web3 |
-| 🔐 **Cybersecurity** | Threat Detection, Application Security, Encryption |
-| 💻 **Development** | Software Engineering, Web Development, Full-Stack Development |
-| 📊 **AI & Machine Learning** | Machine Learning, Predictive Models, Data Analysis |
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Featured Projects
 
-### 01 · 🔐 [SecureVault](https://github.com/joshuafrancisjf4/securevault)
-
-A security-focused digital vault designed to protect sensitive files and explore secure data storage.
-
-- AES-256-GCM authenticated file encryption.
-- Password-based key derivation.
-- Two-factor authentication.
-- Automatic inactivity-based vault locking.
-
-`Python` `Flask` `Cryptography` `TOTP`
-
-[View Repository →](https://github.com/joshuafrancisjf4/securevault)
+| Project                                                                                        | Description                                                             |
+| :--------------------------------------------------------------------------------------------- | :---------------------------------------------------------------------- |
+| 🔐 [SecureVault](https://github.com/joshuafrancisjf4/securevault)                              | Secure digital vault with encryption and authentication features.       |
+| ☁️ [CloudSentinel AI](https://github.com/joshuafrancisjf4/CloudSentinel-AI)                    | AWS resource discovery and cloud cost intelligence.                     |
+| 🛡️ [CloudGaurd](https://github.com/joshuafrancisjf4/cloudgaurd)                               | Cloud-related development and security exploration.                     |
+| 🖥️ [Endpoint Threat Detection](https://github.com/joshuafrancisjf4/Endpoint-Threat-detection) | Endpoint activity analysis and machine-learning-based threat detection. |
 
 ---
 
-### 02 · ☁️ [CloudSentinel AI](https://github.com/joshuafrancisjf4/CloudSentinel-AI)
+### 📊 GitHub Statistics
 
-An AWS cloud resource discovery and cost intelligence project focused on helping identify cloud resources and understand infrastructure costs.
+\<p align="center">
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=joshuafrancisjf4&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=joshuafrancisjf4\&show_icons=true\&theme=github_dark\&hide_border=true\&rank_icon=github)" />
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=joshuafrancisjf4&layout=compact&theme=github_dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=joshuafrancisjf4\&layout=compact\&theme=github_dark\&hide_border=true)" />
+\</p>
 
-- Multi-region AWS resource discovery.
-- Identification of potentially unused cloud resources.
-- Monthly cost estimation.
-- Structured JSON reporting.
+### 📈 Contribution Graph
 
-`Python` `AWS` `Boto3` `Pytest`
-
-[View Repository →](https://github.com/joshuafrancisjf4/CloudSentinel-AI)
-
----
-
-### 03 · 🛡️ [CloudGaurd](https://github.com/joshuafrancisjf4/cloudgaurd)
-
-A cloud-related development project exploring practical cloud technologies and application architecture.
-
-[View Repository →](https://github.com/joshuafrancisjf4/cloudgaurd)
+\<p align="center">
+&#x20; \<img width="100%" src="[https://github-readme-activity-graph.vercel.app/graph?username=joshuafrancisjf4&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=joshuafrancisjf4\&bg_color=0d1117\&color=58a6ff\&line=1f6feb\&point=58a6ff\&area=true\&hide_border=true)"/>
+\</p>
 
 ---
 
-### 04 · 🖥️ [Endpoint Threat Detection](https://github.com/joshuafrancisjf4/Endpoint-Threat-detection)
+### 🤝 Connect With Me
 
-A machine-learning-based project for analyzing endpoint activity and identifying potentially suspicious events.
-
-- Endpoint activity classification.
-- Prediction-based risk scoring.
-- Random Forest and Isolation Forest experiments.
-- Interactive Streamlit dashboard and CSV export.
-
-`Python` `Streamlit` `Scikit-learn` `Pandas` `Plotly`
-
-[View Repository →](https://github.com/joshuafrancisjf4/Endpoint-Threat-detection)
+\<p align="center">   \<a href="[https://github.com/joshuafrancisjf4](https://github.com/joshuafrancisjf4)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>   \</a>   \<a href="[https://www.linkedin.com/in/joshuafrancisjf4/](https://www.linkedin.com/in/joshuafrancisjf4/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>   \</a> \</p>
 
 ---
 
-## 📊 GitHub Overview
+### 🌱 Currently Exploring
 
-<div align="center">
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge&logo=bitcoin&logoColor=white](https://img.shields.io/badge/Blockchain-121D33?style=for-the-badge\&logo=bitcoin\&logoColor=white)"/>
+&#x20; \<img src="[https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/Agentic_AI-6A5ACD?style=for-the-badge\&logo=openai\&logoColor=white)"/>
+\</p>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=joshuafrancisjf4&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" alt="GitHub Statistics" />
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joshuafrancisjf4&layout=compact&theme=github_dark&hide_border=true" alt="Most Used Languages" />
-
-</div>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=joshuafrancisjf4&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true" alt="GitHub Contribution Activity" />
-
-</div>
+- ⛓️ Exploring **Blockchain** — decentralized systems, smart contracts, and Web3.
+- 🤖 Exploring **Agentic AI** — AI agents, autonomous workflows, and intelligent applications.
 
 ---
 
-## 🤝 Let's Connect
+\<p align="center">
+&#x20; \<i>Learning continuously. Building consistently. Improving every day.\</i>
+\</p>
 
-I'm always open to connecting with developers, exchanging ideas, collaborating on projects, and exploring opportunities to learn and grow.
-
-<div align="center">
-
-<a href="https://github.com/joshuafrancisjf4">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://www.linkedin.com/in/joshuafrancisjf4/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-</a>
-
-<br/><br/>
-
-**Learning continuously · Building consistently · Improving every day**
-
-⭐ Thanks for visiting my profile!
-
-</div>
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:58A6FF&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:0D1117,50:1F6FEB,100:58A6FF\&height=120\&section=footer)" width="100%"/>
+\</p>
